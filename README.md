@@ -21,7 +21,7 @@
 
 4. Test the setup:
    ```bash
-   uv run python main.py info --ticker HIGHNY-25JAN16
+   uv run python main.py info --ticker KXHIGHNY-26JAN15-T41
    ```
 
 ## Step 2: Implement Your Strategy
